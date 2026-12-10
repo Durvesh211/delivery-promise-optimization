@@ -6,8 +6,10 @@ import os
 import streamlit as st
 
 
-API_URL = os.getenv("API_URL", "http://127.0.0.1:8000")
-
+API_URL = os.getenv(
+    "API_URL",
+    "https://delivery-promise-optimization.onrender.com"
+)
 PROJECT_ROOT = Path(__file__).resolve().parent
 SELLER_FILE = PROJECT_ROOT / "data" / "raw" / "olist_sellers_dataset.csv"
 

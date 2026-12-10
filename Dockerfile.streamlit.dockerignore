@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.git/
+.vscode/
+.pytest_cache/
+tests/
+models/
+delivery_model_package.zip

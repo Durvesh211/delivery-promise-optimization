@@ -1,0 +1,13 @@
+
+.venv/
+__pycache__/
+*.pyc
+.git/
+.vscode/
+.pytest_cache/
+tests/
+data/
+delivery_model_package.zip
+streamlit_app.py
+requirements.txt
+requirements-streamlit.txt
